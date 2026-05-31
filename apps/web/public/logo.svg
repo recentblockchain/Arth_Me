@@ -1,0 +1,26 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arth_Social">
+  <defs>
+    <linearGradient id="arthGrad" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3c5"/>
+      <stop offset="0.55" stop-color="#3ba9ff"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <radialGradient id="arthGlow" cx="0.5" cy="0.4" r="0.7">
+      <stop stop-color="#0f1626"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#arthGlow)" stroke="url(#arthGrad)" stroke-width="6"/>
+  <!-- stylized 'A' as interconnected nodes (a social/identity graph) -->
+  <g stroke="url(#arthGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M82 182 L128 70 L174 182"/>
+    <path d="M100 138 L156 138"/>
+  </g>
+  <g fill="url(#arthGrad)">
+    <circle cx="128" cy="70" r="13"/>
+    <circle cx="82" cy="182" r="13"/>
+    <circle cx="174" cy="182" r="13"/>
+    <circle cx="100" cy="138" r="9"/>
+    <circle cx="156" cy="138" r="9"/>
+  </g>
+</svg>

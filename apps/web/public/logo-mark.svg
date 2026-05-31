@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arth_Social mark">
+  <defs>
+    <linearGradient id="m" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3c5"/>
+      <stop offset="0.55" stop-color="#3ba9ff"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#m)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M70 192 L128 56 L186 192"/>
+    <path d="M96 140 L160 140"/>
+  </g>
+  <g fill="url(#m)">
+    <circle cx="128" cy="56" r="16"/>
+    <circle cx="70" cy="192" r="16"/>
+    <circle cx="186" cy="192" r="16"/>
+  </g>
+</svg>

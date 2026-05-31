@@ -1,0 +1,41 @@
+# Arth_Social — full-stack local/production composition.
+# Brings up the API gateway, the web client, and a local IPFS node.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      API_PORT: 4000
+      NODE_ENV: production
+      CORS_ORIGIN: http://localhost:3000
+      IPFS_API_URL: http://ipfs:5001
+      L2_RPC_URL: ${L2_RPC_URL:-}
+      L2_CHAIN_ID: ${L2_CHAIN_ID:-42161}
+      JWT_SECRET: ${JWT_SECRET:-change-me}
+    ports:
+      - "4000:4000"
+    depends_on:
+      - ipfs
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:4000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+  ipfs:
+    image: ipfs/kubo:latest
+    ports:
+      - "5001:5001" # API
+      - "8080:8080" # gateway
+    volumes:
+      - ipfs_data:/data/ipfs
+
+volumes:
+  ipfs_data:

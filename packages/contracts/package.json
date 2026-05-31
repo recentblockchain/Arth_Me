@@ -1,0 +1,16 @@
+{
+  "name": "@arth-social/contracts",
+  "version": "0.1.0",
+  "description": "Arth_Social on-chain modules (modular L2).",
+  "license": "MIT",
+  "scripts": {
+    "build": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network l2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.5",
+    "typescript": "^5.4.5"
+  }
+}
